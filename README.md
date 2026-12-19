@@ -20,3 +20,20 @@ Where the data came from (e.g., a Kaggle dataset, a company database, a public A
 1. Clone this repository: `git clone <https://github.com/username/project.git`>
 2. Install dependencies: `pip install -r requirements.txt`
 3. Run the analysis: `jupyter notebook analysis.ipynb`
+
+
+# Customer Churn Analysis
+
+## Description
+An analysis of customer churn patterns for a telecom company.
+
+## Data Source
+Kaggle Telecom Customer Churn dataset.
+
+## Methods and Tools
+Python, Pandas, Matplotlib
+
+## Key Findings
+Customers on month-to-month contracts are 3x more likely to churn.
+
+
