@@ -31,9 +31,11 @@ An analysis of customer churn patterns for a telecom company.
 Kaggle Telecom Customer Churn dataset.
 
 ## Methods and Tools
-Python, Pandas, Matplotlib
+- Python
+- Pandas
+- Matplotlib
 
 ## Key Findings
-Customers on month-to-month contracts are 3x more likely to churn.
+- Customers on month-to-month contracts are 3x more likely to churn.
 
 
