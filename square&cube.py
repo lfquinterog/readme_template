@@ -1,7 +1,7 @@
 # Create a function that returns the square and the cube of a number
 def square_and_cube(num):
-    square = num * num
-    cube = num * num * num
+    square = num ** 2 # num * num
+    cube = num ** 3 # num * num * num
     return square, cube
 
 # Call the function
